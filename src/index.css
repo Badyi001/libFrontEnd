@@ -1,0 +1,238 @@
+body {
+    margin: 0px;
+    color: #1f2937;
+    background-color: #fff;
+}
+
+.title {
+    color: #ffffff;
+    background-color: #1f3a5f;
+    text-align: center;
+    margin-top: 0;
+    box-shadow: 0 2px 10px rgba(31, 58, 95, 0.18);
+}
+
+.shouyeTitle {
+    text-align: center;
+    color: #1f3a5f;
+}
+
+.FirstPageButton {
+    height: 50px;
+    width: 200px;
+    background-color: #2f6fed;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(47, 111, 237, 0.28);
+    transition: box-shadow 0.2s ease;
+}
+
+.FirstPageButton:hover {
+    box-shadow: 0 6px 16px rgba(47, 111, 237, 0.36);
+}
+
+.line {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/*登录页*/
+.loginTitle {
+    text-align: center;
+    color: #1f3a5f;
+}
+
+.loginMain {
+    display: flex;
+    justify-content: center;
+}
+
+.loginCard {
+    box-sizing: border-box;
+    padding: 16px;
+    height: 70vh;
+    width: 30vw;
+    border-radius: 16px;
+    background-color: #ffffff;
+    left: 15vw;
+    box-shadow: 0 12px 32px rgba(31, 58, 95, 0.14);
+}
+
+/*账号页*/
+.bookTable {
+    width: 90%;
+    margin: 16px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.bookTable th,
+.bookTable td {
+    text-align: left;
+    padding: 10px 16px;
+    border-bottom: 1px solid #e3e8ef;
+}
+
+.bookTable th {
+    color: #475569;
+}
+
+.homebox {
+    width: 100vw;
+    height: 50vh;
+    background-color: #e8eef6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+/*查询记录卡片：脱离文档流贴到屏幕右边，样式和借书/还书卡片区分开*/
+.homebox > :last-child {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #f4f7fb;
+    border: 1px solid #cbd5e1;
+    box-shadow: none;
+}
+
+.borrow {
+    box-sizing: border-box;
+    padding: 16px;
+    width: 300px;
+    height: 45vh;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(31, 58, 95, 0.1);
+}
+
+.return {
+    box-sizing: border-box;
+    padding: 16px;
+    width: 300px;
+    height: 45vh;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(31, 58, 95, 0.1);
+}
+
+/*表单控件*/
+button {
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    padding: 7px 16px;
+    color: #ffffff;
+    background-color: #2f6fed;
+    border: 1px solid #2f6fed;
+    border-radius: 8px;
+}
+
+input {
+    box-sizing: border-box;
+    width: 200px;
+    font-family: inherit;
+    font-size: 15px;
+    padding: 7px 12px;
+    color: #1f2937;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:hover {
+    border-color: #94a3b8;
+}
+
+input:focus {
+    border-color: #2f6fed;
+    box-shadow: 0 0 0 3px rgba(47, 111, 237, 0.18);
+}
+
+/* 管理员图书操作 */
+.bookActions {
+    width: 90%;
+    margin: 32px auto;
+    display: grid;
+    gap: 32px;
+}
+
+.bookActions h3 {
+    margin: 0 0 14px;
+    color: #1f3a5f;
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+.bookFields {
+    display: grid;
+    grid-template-columns: 130px 1.5fr 1fr 130px 110px;
+    align-items: end;
+    gap: 16px;
+}
+
+.addBookTitle {
+    grid-column: span 2;
+}
+
+.deleteBookFields {
+    grid-template-columns: 130px 110px;
+}
+
+.bookFields label {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.bookFields input {
+    width: 100%;
+    height: 42px;
+    font-weight: 400;
+}
+
+.bookFields button {
+    height: 42px;
+    padding: 0 24px;
+    font-weight: 600;
+}
+
+.bookActions p {
+    margin: 10px 0 0;
+    color: #1f3a5f;
+}
+
+.bookActions p:empty {
+    margin: 0;
+}
+
+@media (max-width: 860px) {
+    .bookFields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .addBookTitle {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 520px) {
+    .bookFields {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
